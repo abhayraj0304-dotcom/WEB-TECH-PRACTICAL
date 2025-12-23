@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let movies =["Inception", "Interstellar", "Tholi Prema", " The Dark Knight", "Avengers"];
+        
+       
+            if (movies[0].toLowerCase() === "inception"){
+                document.write("First Movie is Inception", "<br> <br>");  
+            } 
+            if (movies[4].toLowerCase() === "avengers"){
+                document.write("Last Movie is Avengers", "<br> <br>");
+            }
+            movies.push("Titanic", "Fidaa");
+            document.write("new movie array: " + movies + "<br> <br>");
+            movies.shift();
+            document.write("After removing first movie:" + movies +"<br> <br>");
+            movies.forEach(function(movie, index){
+                document.write("Movie " + (index + 1) + ": " + movie + "<br>");
+            });
+    </script>
+    
+</body>
+</html>

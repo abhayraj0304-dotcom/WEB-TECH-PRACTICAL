@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Arithmetic Operations</title>
+</head>
+<body>
+    <h2>Basic Arithmetic Operations</h2>
+
+    <script>
+
+        let num1 = parseFloat(prompt("Enter first number:"));
+        let num2 = parseFloat(prompt("Enter second number:"));
+
+        let sum = num1 + num2;
+        let diff = num1 - num2;
+        let product = num1 * num2;
+        let division = num1 / num2;
+
+        document.write("<h3>Results:</h3>");
+        document.write("Addition: " + sum + "<br>");
+        document.write("Subtraction: " + diff + "<br>");
+        document.write("Multiplication: " + product + "<br>");
+
+        if (num2 === 0) {
+            document.write("Division: Cannot divide by 0");
+        } else {
+            document.write("Division: " + division);
+        }
+    </script>
+
+</body>
+</html>

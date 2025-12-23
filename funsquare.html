@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculate Square</title>
+    <script>
+        function calculateSquare(num) {
+            return num * num;
+        }
+        function handleClick() {     
+            let number = document.getElementById("num").value;      
+            number = Number(number);
+            let result = calculateSquare(number);
+            alert("Square of " + number + " is: " + result);
+        }
+    </script>
+</head>
+<body>
+    <h2>Square Calculator</h2>
+    Enter a number: <input type="text" id="num">
+
+    <button onclick="handleClick()">Calculate Square</button>
+
+</body>
+</html>

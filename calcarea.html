@@ -1,0 +1,90 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Area Calculator</title>
+    <style>
+        body { font-family: Arial; margin: 30px; }
+        .box { margin-top: 15px; }
+        div {
+            border: 5px solid rgb(61, 248, 248);
+            
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Area Calculator</h2>
+
+<label>Select Shape:</label>
+<select id="shape" onchange="showFields()">
+    <option value="">--Select--</option>
+    <option value="circle">Circle</option>
+    <option value="rectangle">Rectangle</option>
+    <option value="square">Square</option>
+</select>
+
+<div id="inputs" class="box"></div>
+
+<button onclick="calculateArea()">Calculate Area</button>
+
+<h3 id="result"></h3>
+
+<script>
+    function showFields() {
+        let shape = document.getElementById("shape").value;
+        let inputDiv = document.getElementById("inputs");
+
+        if (shape === "circle") {
+            inputDiv.innerHTML = `
+                <label>Enter Radius:</label>
+                <input type="number" id="radius">
+            `;
+        }
+        else if (shape === "rectangle") {
+            inputDiv.innerHTML = `
+                <label>Enter Length:</label>
+                <input type="number" id="length"><br><br>
+                <label>Enter Width:</label>
+                <input type="number" id="width">
+            `;
+        }
+        else if (shape === "square") {
+            inputDiv.innerHTML = `
+                <label>Enter Side:</label>
+                <input type="number" id="side">
+               `;
+        }
+        else {
+            inputDiv.innerHTML = "";
+        }
+    }
+
+    function calculateArea() {
+        let shape = document.getElementById("shape").value;
+        let result = document.getElementById("result");
+
+        if (shape === "circle") {
+            let r = parseFloat(document.getElementById("radius").value);
+            let area = 3.1416 * r * r;
+            result.innerHTML = "Area of Circle = " + area.toFixed(2);
+        }
+        else if (shape === "rectangle") {
+            let l = parseFloat(document.getElementById("length").value);
+            let w = parseFloat(document.getElementById("width").value);
+            let area = l * w;
+            result.innerHTML = "Area of Rectangle = " + area;
+        }
+        else if (shape === "square") {
+            let s = parseFloat(document.getElementById("side").value);
+            let area = s * s;
+            result.innerHTML = "Area of Square = " + area;
+        }
+        else {
+            result.innerHTML = "Please select a shape!";
+        }
+    }
+</script>
+
+</body>
+</html>

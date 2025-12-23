@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- function to calculate the factorial of a given number -->
+     <script>
+        function factorial(n){
+            if (n===0 || n===1){
+                return 1;
+            }else{
+                return n * factorial(n-1);
+            }
+        }
+        let number = 5; // You can change this value to test with other numbers
+        // let result = factorial(number);
+        document.write("The factorial of " + number + " is " + factorial(number));
+        </script>
+
+        
+    
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <h1>IF ELSE IF ELSE</h1>
+    <p> Time based greeting</p>
+    <p id="demo"></p>
+    <script>
+        const time = new Date().getHours();
+        let greeting;
+        if (time>=5 && time<12){
+            greeting = "GOOD MORNING";
+        }
+        else if(time>=12 && time<19){
+            greeting= "GOOD EVENING";
+        }
+        else {
+            greeting= "GOOD NIGHT";
+        }
+            
+        document.getElementById("demo").innerHTML = greeting;
+    </script>
+</body>
+</html>

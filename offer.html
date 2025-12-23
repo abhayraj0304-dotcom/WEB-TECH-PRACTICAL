@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let price=[300,200,500,450];
+        let total=0;
+        for( let cost of price){
+            offer = cost /10;
+            total += cost - offer;
+        document.write("Price after offer: " + (cost - offer) + "<br>");
+        }
+        document.write("Total after offers: " + total + "<br>");
+
+
+
+    </script>
+    
+</body>
+</html>
